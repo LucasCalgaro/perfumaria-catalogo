@@ -22,9 +22,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Julio Perfumes",
+  title: "Demo Catalogo de Perfumaria",
   description:
-    "Confira os perfumes com os melhores preços em Deodápolis e região, aqui na Júlio Perfumes!",
+    "A melhor gestão de perfumaria você encontra aqui!",
 };
 
 export default function RootLayout({
